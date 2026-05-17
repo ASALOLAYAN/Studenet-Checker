@@ -1,0 +1,7 @@
+Student Performance Report
+--------------------------
+Student Name: Fahad
+student_ID : 112
+Score: 85.0
+Status: Excellent
+Date: 2026-05-16 22:29:39
