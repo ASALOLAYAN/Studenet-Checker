@@ -1,0 +1,9 @@
+
+Student Performance Report
+--------------------------
+Student Name: ziyad
+Student ID: 876
+Score: 87.0
+Status: Excellent
+Advice: try advanced exercises.
+Date: 2026-05-18 10:03:06

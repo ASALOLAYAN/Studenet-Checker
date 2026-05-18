@@ -1,7 +1,9 @@
+
 Student Performance Report
 --------------------------
-Student Name: nasser
-student_ID : 334
-Score: 56.0
-Status: Passed
-Date: 2026-05-17 09:15:46
+Student Name: Nasser
+Student ID: 986
+Score: 88.0
+Status: Excellent
+Advice: try advanced exercises.
+Date: 2026-05-18 09:57:15

@@ -1,7 +1,9 @@
+
 Student Performance Report
 --------------------------
 Student Name: Abdullah
-student_ID : 111
-Score: 77.0
-Status: Passed
-Date: 2026-05-16 22:29:25
+Student ID: 421
+Score: 98.0
+Status: Excellent
+Advice: try advanced exercises.
+Date: 2026-05-18 09:56:44

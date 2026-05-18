@@ -1,0 +1,9 @@
+
+Student Performance Report
+--------------------------
+Student Name: raed
+Student ID: 123
+Score: 65.0
+Status: Passed
+Advice: passed but need more practice.
+Date: 2026-05-18 09:57:05
